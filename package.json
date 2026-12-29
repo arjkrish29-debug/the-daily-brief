@@ -1,0 +1,12 @@
+{
+  "name": "the-current-news-membership",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Subscriber-only live news app with Stripe Checkout",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

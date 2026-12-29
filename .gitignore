@@ -1,0 +1,5 @@
+.env
+.cookie-secret
+accounts.json
+node_modules/
+.DS_Store
